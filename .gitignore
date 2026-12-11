@@ -43,3 +43,13 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+
+# Fastlane & Ruby dependencies
+android/fastlane/
+android/vendor/
+ios/fastlane/
+ios/vendor/
+
+# Build directories
+build/
